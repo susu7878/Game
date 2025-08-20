@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css?family=Press+Start+2P&display=swap');
+
+body{
+    background: #333;
+}
+
+html{
+    font-size: 63.5%;
+}
+
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    color: #eee;
+    font-family: 'Press Start 2P', sans-serif;
+}
+
+header div{
+    padding: 10px 20px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+div.start-part {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;         
+
+}
+  
+.start-part > div:first-child{
+    background-color: #eee;
+    padding: 10px 25px;
+}
+
+.start-part > div:first-child h1{
+    color: #000;  
+}
+
+header{
+    border-bottom: 7px white solid; 
+}
+
+.number{
+    background-color: aliceblue;
+    padding: 25px 40px;
+    display: inline-block;
+    font-size: 50px;
+    position: relative;
+    justify-self: center;
+    transform: translate(-50%,-50%);
+    left: 50%;
+    text-align: center;
+    color: #000;
+}
+
+.number h1{
+    color: #000;
+}
+
+main > div:last-child{
+    width: 70%;
+    margin: auto;
+}
+
+.left ,.right{
+display: flex;
+flex-direction: column;
+align-items: center;
+gap: 25px;
+font-size: 2.50rem;
+}
+
+.guess{
+background:none;
+font-size: 4rem;
+width: 17rem;
+padding: 3rem 0rem;
+text-align: center;
+outline: #eee;
+border: #eee 2px solid;
+}
+
+.check{
+ background-color: #eee;
+ color: #333;
+ width: 17rem;
+ padding: 20px 0;
+ border: none;
+}
+
+main > div:last-child{
+    display: flex;
+    justify-content: space-between;
+}
